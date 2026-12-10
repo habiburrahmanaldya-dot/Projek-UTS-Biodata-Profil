@@ -1,0 +1,27 @@
+PROYEK WEBSITE BIODATA UTS - 5 HALAMAN
+
+Halaman:
+1. index.html = Dashboard / pengenalan pemilik
+2. biodata.html = Biodata pribadi + Tentang Saya
+3. keahlian-kontak.html = HTML, CSS, JavaScript, Microsoft Office + kontak
+4. pendidikan.html = Riwayat pendidikan
+5. tentang-website.html = Tujuan dan teknologi pembuatan website
+
+Cara menjalankan:
+- Ekstrak ZIP.
+- Buka folder ini melalui VS Code.
+- Jalankan index.html dengan Live Server.
+
+Lengkapi semua teks dalam tanda [ ... ] dengan data milik sendiri.
+Foto profil:
+- Buat/simpan foto di assets/images/profil.jpeg.
+- Foto akan tampil otomatis jika nama dan lokasi file tepat.
+
+WhatsApp:
+- Pada file keahlian-kontak.html, ubah tautan https://wa.me/62XXXXXXXXXX
+  menjadi nomor aktif dengan kode negara 62 tanpa angka 0 di depan.
+- Ubah juga teks [Nomor WhatsApp].
+Email:
+- Ubah emailkamu@example.com pada href mailto dan teks [Alamat email].
+
+Jangan memindahkan file CSS/JS dari folder assets.
